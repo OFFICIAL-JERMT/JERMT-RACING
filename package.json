@@ -1,0 +1,15 @@
+{
+  "name": "inmeh-hub-os",
+  "version": "1.0.0",
+  "description": "INMEH Irish National Motorsport Engineering Hub Operating System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": ["inmeh", "motorsport", "operations"],
+  "author": "INMEH"
+}
